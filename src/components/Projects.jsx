@@ -26,6 +26,7 @@ function Projects() {
         "Machine Learning",
       ],
       status: "Academic Project",
+      link: "https://github.com/gksubed/fifa-world-cup-data-analysis.git",
     },
     {
       id: 3,
@@ -66,17 +67,20 @@ function Projects() {
                   ))}
                 </div>
 
-                <span className="project-status">{project.status}</span>
-                {project.link && (
-                  <a
-                    href={project.link}
-                    className="project-link"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    View Project ↗
-                  </a>
-                )}
+                <div className="project-footer">
+                  <span className="project-status">{project.status}</span>
+
+                  {project.link && (
+                    <a
+                      href={project.link}
+                      className="project-link"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      View Project ↗
+                    </a>
+                  )}
+                </div>
               </div>
             </div>
           ))}

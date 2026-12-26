@@ -1210,18 +1210,20 @@ footer {
   margin-top: 15px;
   padding: 9px 16px;
   background: var(--primary-color);
-  color: #ffffff;
+  color: var(--text-color);
   text-decoration: none;
   border-radius: 5px;
   font-size: 0.9rem;
-  font-weight: 500;
-  transition: background 0.3s ease;
+  font-weight: 600;
+  transition: color 0.3s ease;
 }
 
 .project-link:hover {
   background: var(--primary-hover);
-  color: #ffffff;
+  color: var(--text-hover);
+  text-decoration: underline;
 }
+
 .form-success {
   margin-top: 15px;
   color: #16a34a;
@@ -1264,4 +1266,16 @@ footer {
   width: 1px;
   height: 1px;
   overflow: hidden;
+}
+
+.project-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.project-status {
+  display: inline-block;
 }
