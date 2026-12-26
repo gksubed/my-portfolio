@@ -5,7 +5,7 @@ function Hero() {
   return (
     <section id="home" className="hero">
       <div className="hero-content">
-        <h1>Hi, I'm {portfolio.name} Subedi</h1>
+        <h1>Hi, I'm GK {portfolio.name} Subedi</h1>
 
         <h2>{portfolio.title}</h2>
 
