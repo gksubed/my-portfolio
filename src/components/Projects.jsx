@@ -4,12 +4,13 @@ function Projects() {
   const projects = [
     {
       id: 1,
-      title: "BN Australia",
-      category: "Full-Stack Web Application",
+      title: "BOOM Radio Website",
+      category: "WordPress Website Development",
       description:
-        "A business directory platform designed to connect communities, businesses and opportunities across Australia. Includes business registration, category management, submission workflows and administrator approval.",
-      tech: ["Laravel", "PHP", "React", "Inertia.js", "MariaDB", "Bootstrap"],
-      status: "In Development",
+        "A website redesign and development project focused on creating a responsive online presence for BOOM Radio, featuring radio shows, podcasts and station information.",
+      tech: ["WordPress", "PHP", "HTML", "CSS", "Responsive Web Design"],
+      status: "Completed Academic Project",
+      link: "https://boomradio.com.au/",
     },
     {
       id: 2,
@@ -25,6 +26,15 @@ function Projects() {
         "Machine Learning",
       ],
       status: "Academic Project",
+    },
+    {
+      id: 3,
+      title: "BN Australia",
+      category: "Full-Stack Web Application",
+      description:
+        "A business directory platform designed to connect communities, businesses and opportunities across Australia. Includes business registration, category management, submission workflows and administrator approval.",
+      tech: ["Laravel", "PHP", "React", "Inertia.js", "MariaDB", "Bootstrap"],
+      status: "In Development",
     },
   ];
 
@@ -57,6 +67,16 @@ function Projects() {
                 </div>
 
                 <span className="project-status">{project.status}</span>
+                {project.link && (
+                  <a
+                    href={project.link}
+                    className="project-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    View Project ↗
+                  </a>
+                )}
               </div>
             </div>
           ))}

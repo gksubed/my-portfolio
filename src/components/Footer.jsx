@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import portfolio from "../config/portfolio";
-import logo from "../assets/images/logo.svg";
+import logo from "../assets/images/deepak-logo-design1000.png";
 
 function Footer() {
   const [copied, setCopied] = useState(false);

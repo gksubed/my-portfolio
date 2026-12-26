@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import logo from "../assets/images/logo.svg";
+import logo from "../assets/images/deepak-logo-design1000.png";
 import portfolio from "../config/portfolio";
 
 function Header() {
@@ -44,7 +44,7 @@ function Header() {
             scrollToSection("home");
           }}
         >
-          <img src={logo} alt={`${portfolio.name} logo`} />
+          <img src={logo} alt="Deepak - Web Developer" />
           <span>{portfolio.name}</span>
         </a>
 

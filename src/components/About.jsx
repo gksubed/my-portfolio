@@ -1,5 +1,5 @@
 import React from "react";
-import logo from "../assets/images/logo.svg";
+import profilePhoto from "../assets/images/deep-transparent.png";
 
 function About() {
   // const skills = [
@@ -19,16 +19,16 @@ function About() {
 
   const education = [
     {
-      qualification: "Diploma of Information Technology",
-      specialisation: "Front End Web Development",
-      institution: "North Metropolitan TAFE",
-      period: "July 2025 - June 2026",
-    },
-    {
       qualification: "ICT50220 Diploma of Information Technology",
       specialisation: "Back End Web Development",
       institution: "North Metropolitan TAFE",
       period: "July 2026 - December 2026",
+    },
+    {
+      qualification: "Diploma of Information Technology",
+      specialisation: "Front End Web Development",
+      institution: "North Metropolitan TAFE",
+      period: "July 2025 - June 2026",
     },
     {
       qualification: "Certificate IV in Information Technology",
@@ -51,7 +51,11 @@ function About() {
         <h2>About Me</h2>
 
         <div className="about-content">
-          <img src={logo} alt="Portfolio logo" className="profile-img" />
+          <img
+            src={profilePhoto}
+            alt="Deepak - Web Developer"
+            className="profile-img"
+          />
 
           <div>
             <h3>Web Developer | Laravel & React</h3>
